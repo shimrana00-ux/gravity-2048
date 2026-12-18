@@ -1,17 +1,12 @@
-# Gravity 2048
+# gravity-2048
 
-A gravity-driven tile puzzle where the board settles after each move.
+A free, independent browser game. Open `index.html` directly in Chrome, Edge, Firefox, or Safari. No Google Canvas, install, build step, account, or external runtime required.
 
-**Play locally:** download or clone this repository and open `index.html` in any modern browser. No install, account, build step, or third-party runtime is required.
+## Controls
+Use arrow keys or WASD on desktop, or swipe on touch screens. Your best score is saved locally in this browser.
 
-**Controls:** Arrow keys or WASD on desktop; swipe on touch screens. Your best score is saved locally in this browser.
+## Free browser hosting
+This repository includes a GitHub Actions workflow for GitHub Pages. After this change is merged to `main`, choose **GitHub Actions** under Settings → Pages. The public site will then be available at `https://shimrana00-ux.github.io/gravity-2048/` once deployment completes.
 
-## Publish free
-
-This repository includes a GitHub Actions Pages workflow. In repository Settings → Pages, select **GitHub Actions** as the source. After the workflow is enabled and the change is merged to `main`, the game can be served as a normal public website at `https://shimrana00-ux.github.io/gravity-2048/`.
-
-## Technology
-
-Self-contained HTML5, CSS, and JavaScript. Responsive layout, keyboard and touch input, reduced-motion support, local score persistence, and no external dependencies.
-
-Source: [GitHub repository](https://github.com/shimrana00-ux/gravity-2048).
+## Source
+All gameplay, styling, and controls are in the self-contained `index.html` file. No third-party dependencies.
